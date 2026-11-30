@@ -62,3 +62,7 @@ header{position:sticky;top:0;z-index:10;background:#f6f5f1ed;backdrop-filter:blu
 .powerbi-back{margin-top:6px}
 @media(max-width:850px){.powerbi-layout{grid-template-columns:minmax(0,1fr) 220px;gap:24px}.powerbi-figure{width:100%}.powerbi-sidebar{padding:17px}}
 @media(max-width:680px){.powerbi-hero{padding:42px 0 38px}.powerbi-meta{gap:7px 12px}.powerbi-meta span+span:before{margin-right:10px}.powerbi-content{padding:34px 0 50px}.powerbi-layout{grid-template-columns:1fr;gap:28px}.powerbi-sidebar{position:static;order:-1}.powerbi-main{order:1}.powerbi-section{margin-bottom:36px}.powerbi-figure{padding:6px;margin-top:16px}.powerbi-figure img{max-height:300px}.powerbi-capabilities{grid-template-columns:1fr}.section-heading{gap:11px}}
+
+
+/* Power BI earned value dashboard project */
+.card-image.powerbi-earned{background-image:linear-gradient(180deg,#101f3200,#101f3240),url("../images/powerbi-earned-value-dashboard.svg");background-position:center;background-size:cover}
