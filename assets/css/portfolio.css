@@ -80,3 +80,7 @@ header{position:sticky;top:0;z-index:10;background:#f6f5f1ed;backdrop-filter:blu
 /* Compact homepage portfolio header: keep the section label and project link on one row. */
 .portfolio-projects-heading{align-items:center}
 .portfolio-projects-heading>.eyebrow{margin:0}
+
+
+/* YouTube media statistics project visual */
+.card-image.youtube-statistics{background-image:linear-gradient(180deg,#101f3200,#101f3240),url("../images/YouTube-Statistics-and-Facts.png");background-position:center;background-size:cover}
