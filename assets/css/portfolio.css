@@ -65,4 +65,4 @@ header{position:sticky;top:0;z-index:10;background:#f6f5f1ed;backdrop-filter:blu
 
 
 /* Power BI earned value dashboard project */
-.card-image.powerbi-earned{background-image:linear-gradient(180deg,#101f3200,#101f3240),url("../images/powerbi-earned-value-dashboard.svg");background-position:center;background-size:cover}
+.card-image.powerbi-earned{background-image:linear-gradient(180deg,#101f3200,#101f3240),url("../images/powerbi-earned-value-dashboard.png");background-position:center;background-size:cover}
