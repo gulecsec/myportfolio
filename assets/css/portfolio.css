@@ -76,3 +76,7 @@ header{position:sticky;top:0;z-index:10;background:#f6f5f1ed;backdrop-filter:blu
 /* Keep the homepage portfolio heading on one line at desktop sizes. */
 .portfolio-heading{font-size:clamp(25px,3vw,38px);white-space:nowrap;letter-spacing:-.045em}
 @media(max-width:680px){.portfolio-heading{font-size:clamp(24px,6vw,32px);white-space:normal}}
+
+/* Compact homepage portfolio header: keep the section label and project link on one row. */
+.portfolio-projects-heading{align-items:center}
+.portfolio-projects-heading>.eyebrow{margin:0}
