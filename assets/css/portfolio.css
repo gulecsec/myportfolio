@@ -22,3 +22,43 @@ header{position:sticky;top:0;z-index:10;background:#f6f5f1ed;backdrop-filter:blu
 .card-image.powerbi-schedule{background-image:linear-gradient(180deg,#101f3200,#101f3240),url("../images/Main%20Page.png");background-position:center;background-size:cover}
 .powerbi-figure{margin:24px 0 34px;background:#fff;border:1px solid var(--line);padding:10px}.powerbi-figure img{display:block;width:100%;height:auto;max-height:none;object-fit:contain}.powerbi-figure figcaption{font-size:11px;color:var(--muted);padding:10px 4px 2px;line-height:1.6}
 @media(max-width:680px){.powerbi-figure{padding:6px;margin:18px 0 26px}}
+
+
+
+/* Refined Power BI case-study layout */
+.powerbi-hero{padding:52px 0 48px}
+.powerbi-hero h1{font-size:clamp(38px,4.4vw,58px);margin-bottom:14px;max-width:780px}
+.powerbi-hero>.container>p:not(.eyebrow){font-size:15px;line-height:1.8;max-width:720px;margin:0;color:#c2ccd6}
+.powerbi-meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;color:#d6dfe7;font-size:11px}
+.powerbi-meta span+span:before{content:"·";margin-right:20px;color:var(--gold)}
+.powerbi-content{padding:48px 0 68px}
+.powerbi-layout{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:40px;align-items:start}
+.powerbi-main{min-width:0;max-width:850px}
+.powerbi-section{margin:0 0 48px}
+.section-heading{display:flex;align-items:flex-start;gap:16px;margin-bottom:12px}
+.section-number{font:700 12px var(--display);color:var(--blue);border:1px solid #d5dce1;padding:7px 9px;line-height:1}
+.section-heading .eyebrow{margin:0 0 7px;font-size:9px}
+.powerbi-section h2{font-size:clamp(25px,2.6vw,32px);margin:0}
+.section-intro{max-width:760px;margin:0 0 20px;font-size:14px;line-height:1.85;color:var(--muted)}
+.powerbi-figure{width:min(100%,760px);margin:22px auto 0;padding:9px;background:#fff;border:1px solid var(--line);box-shadow:0 8px 24px #101f320a}
+.powerbi-figure img{display:block;width:100%;height:auto;max-height:430px;object-fit:contain;object-position:center;background:#f7f8f8}
+.powerbi-figure figcaption{font-size:11px;line-height:1.65;color:var(--muted);padding:11px 5px 3px}
+.powerbi-figure figcaption strong{color:var(--navy)}
+.powerbi-capabilities{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.powerbi-capability{background:#fff;border:1px solid var(--line);padding:19px 20px}
+.powerbi-capability h3{font-size:16px;margin:0 0 7px}
+.powerbi-capability p{font-size:12px;line-height:1.75;margin:0;color:var(--muted)}
+.powerbi-sidebar{position:sticky;top:94px;background:#fff;border:1px solid var(--line);padding:22px}
+.sidebar-block+.sidebar-block{border-top:1px solid var(--line);margin-top:20px;padding-top:20px}
+.powerbi-sidebar .eyebrow{font-size:9px;margin-bottom:10px}
+.powerbi-sidebar h3{font-size:18px;margin:0 0 16px}
+.powerbi-sidebar dl{margin:0}
+.powerbi-sidebar dl div{padding:10px 0;border-top:1px solid #edf0f1}
+.powerbi-sidebar dt{font-size:10px;color:var(--muted);margin-bottom:3px}
+.powerbi-sidebar dd{margin:0;font-size:12px;font-weight:600;color:var(--navy);line-height:1.5}
+.powerbi-sidebar ul{padding-left:17px;margin:0}
+.powerbi-sidebar li{font-size:11px;line-height:1.9;color:var(--muted)}
+.powerbi-notice{margin:4px 0 22px;max-width:760px}
+.powerbi-back{margin-top:6px}
+@media(max-width:850px){.powerbi-layout{grid-template-columns:minmax(0,1fr) 220px;gap:24px}.powerbi-figure{width:100%}.powerbi-sidebar{padding:17px}}
+@media(max-width:680px){.powerbi-hero{padding:42px 0 38px}.powerbi-meta{gap:7px 12px}.powerbi-meta span+span:before{margin-right:10px}.powerbi-content{padding:34px 0 50px}.powerbi-layout{grid-template-columns:1fr;gap:28px}.powerbi-sidebar{position:static;order:-1}.powerbi-main{order:1}.powerbi-section{margin-bottom:36px}.powerbi-figure{padding:6px;margin-top:16px}.powerbi-figure img{max-height:300px}.powerbi-capabilities{grid-template-columns:1fr}.section-heading{gap:11px}}
