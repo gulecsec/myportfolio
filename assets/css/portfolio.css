@@ -82,3 +82,20 @@ header{position:sticky;top:0;z-index:10;background:#f6f5f1ed;backdrop-filter:blu
 .portfolio-projects-heading>.eyebrow{margin:0}
 
 .card-image.youtube-statistics{background-image:linear-gradient(180deg,#101f3200,#101f3240),url("../images/YouTube-Statistics-and-Facts.png");background-position:center;background-size:cover}
+
+
+/* Homepage hero: single-line headline with the supporting intro and image aligned beneath it. */
+@media(min-width:681px){
+  .hero-compact .hero-copy{display:contents}
+  .hero-compact .hero-copy>.eyebrow,
+  .hero-compact .hero-copy>h1{grid-column:1 / -1}
+  .hero-compact .hero-copy>.eyebrow{margin-bottom:2px}
+  .hero-compact h1{white-space:nowrap;font-size:clamp(28px,3.05vw,39px);line-height:1.12;margin:0 0 2px;max-width:none}
+  .hero-compact .hero-copy>.lead{grid-column:1;align-self:start}
+  .hero-compact .hero-copy>.actions{grid-column:1;align-self:start;margin-top:18px}
+  .hero-compact .hero-grid>.visual{grid-column:2;grid-row:3 / span 2;align-self:start}
+}
+@media(max-width:680px){
+  .hero-compact .hero-copy{display:contents}
+  .hero-compact h1{white-space:normal}
+}
